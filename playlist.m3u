@@ -261,6 +261,8 @@ https://d7x8z4yuq42qn.cloudfront.net/index_7.m3u8
 https://lightning-tracesport-samsungau.amagi.tv/playlist1080p.m3u8
 #EXTINF:-1 tvg-id="Wild Earth" tvg-name="Wild Earth" tvg-logo="https://raw.githubusercontent.com/Shinichi201/IPTV-Liaoning/refs/heads/main/TVlogos/WE_LOGO_LIGHT.png" group-title="国际",Wild Earth
 https://wildearth-plex.amagi.tv/masterR1080p.m3u8
+#EXTINF:-1 tvg-id="日テレNEWS24" tvg-name="日テレNEWS24" tvg-logo="https://news.ntv.co.jp/images/live-logo.svg" group-title="国际",日テレNEWS24
+https://n24-cdn-live-ybc.ntv.co.jp/ch01/index_high.m3u8
 #EXTINF:-1 tvg-id="QVC Japan" tvg-name="QVC Japan" tvg-logo="https://raw.githubusercontent.com/Shinichi201/IPTV-Liaoning/refs/heads/main/TVlogos/QVC%20Japan.png" group-title="国际",QVC Japan
 http://cdn-live1.qvc.jp/iPhone/800/800.m3u8
 #EXTINF:-1 tvg-id="SHOP CHANNEL" tvg-name="SHOP CHANNEL" tvg-logo="https://raw.githubusercontent.com/Shinichi201/IPTV-Liaoning/refs/heads/main/TVlogos/SHOP%20CHANNEL.png" group-title="国际",SHOP CHANNEL
