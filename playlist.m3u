@@ -159,6 +159,12 @@ http://171.38.107.33:8282/tsfile/live/1081_1.m3u8?key=txiptv&playlive=1&authid=0
 https://o11.163189.xyz/stream/live/ccm/
 #EXTINF:-1 tvg-id="ROCKACTION" tvg-name="ROCKACTION" group-title="影视",ROCKAction
 http://iptv.4666888.xyz/iptv2A.php?id=50
+#EXTINF:-1 tvg-id="CINDIE TV" tvg-name="CINDIE TV" group-title="影视",CINDIE TV
+https://cc-hqw8u5r1nshjc.akamaized.net/scheduler/scheduleMaster/352/variant/22099959.m3u8
+#EXTINF:-1 tvg-id="MyTime Movie Network" tvg-name="MyTime Movie Network" group-title="影视",MyTime Movie Network
+https://appletree-mytime-samsungbrazil.amagi.tv/playlist720p.m3u8
+#EXTINF:-1 tvg-id="Wu Tang Collection" tvg-name="Wu Tang Collection" group-title="影视",Wu Tang Collection
+https://dbrb49pjoymg4.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/9e5f5be6-b8ed-4ae9-ab7c-2cfed1ae9660/5.m3u8
 
 #港澳台
 #EXTINF:-1 tvg-id="翡翠台" tvg-name="翡翠台" group-title="港澳台",翡翠台
@@ -177,6 +183,9 @@ https://o11.163189.xyz/stream/tvb/mzt/
 http://r.jdshipin.com/CkuBd
 #EXTINF:-1 tvg-id="无线新闻" tvg-name="无线新闻" group-title="港澳台",无线新闻
 http://cdn9.163189.xyz/smt1.1.php?id=inews_twn
+#EXTINF:-1 tvg-id="RTHK31" tvg-name="RTHK31" group-title="港澳台",RTHK31
+https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/stream5/streamPlaylist.m3u8
+#https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8
 #EXTINF:-1 tvg-id="VIUTV" tvg-name="VIUTV" group-title="港澳台",VIUTV
 http://r.jdshipin.com/TcKr2
 #EXTINF:-1 tvg-id="NOW新闻" tvg-name="NOW新闻" group-title="港澳台",NOW新闻
@@ -247,6 +256,8 @@ http://tv.groupshare.com.cn/fhtv?id=hk&prefix=86&phone=18972346553&pwd=Sm623008
 https://ntd02.akamaized.net/HD-NY/tracks-v3a1/mono.m3u8
 #EXTINF:-1 tvg-id="新唐人亚太" tvg-name="新唐人亚太" group-title="国际",新唐人亚太
 https://ntd02.akamaized.net/NTDA/index.m3u8
+#EXTINF:-1 tvg-id="BBCNEWS" tvg-name="BBCNEWS" group-title="国际",BBCNEWS
+https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/t=3840/v=pv14/b=5070016/main.m3u8
 #EXTINF:-1 tvg-id="RT News" tvg-name="RT News" tvg-logo="https://raw.githubusercontent.com/Shinichi201/IPTV-Liaoning/refs/heads/main/TVlogos/Russia-today.png" group-title="国际",RT News
 https://rt-glb.rttv.com/dvr/rtnews/playlist_4500Kb.m3u8
 #EXTINF:-1 tvg-id="ABCNews" tvg-name="ABCNews" tvg-logo="https://raw.githubusercontent.com/Shinichi201/IPTV-Liaoning/refs/heads/main/TVlogos/ABC%20News%20Live.png" group-title="国际",ABC News
@@ -259,6 +270,8 @@ http://nmxlive.akamaized.net/hls/live/529965/Live_1/index.m3u8
 https://d7x8z4yuq42qn.cloudfront.net/index_7.m3u8
 #EXTINF:-1 tvg-id="TRACESPORTS" tvg-name="TRACESPORTS" group-title="国际",Trace Sports
 https://lightning-tracesport-samsungau.amagi.tv/playlist1080p.m3u8
+#EXTINF:-1 tvg-id="BEINSPORTSUSA" tvg-name="BEINSPORTSUSA" group-title="国际",BEINSPORTSUSA
+https://d9ssxzmclhfo4.cloudfront.net/bein_sports1080p.m3u8
 #EXTINF:-1 tvg-id="Wild Earth" tvg-name="Wild Earth" tvg-logo="https://raw.githubusercontent.com/Shinichi201/IPTV-Liaoning/refs/heads/main/TVlogos/WE_LOGO_LIGHT.png" group-title="国际",Wild Earth
 https://wildearth-plex.amagi.tv/masterR1080p.m3u8
 #EXTINF:-1 tvg-id="日テレNEWS24" tvg-name="日テレNEWS24" tvg-logo="https://news.ntv.co.jp/images/live-logo.svg" group-title="国际",日テレNEWS24
