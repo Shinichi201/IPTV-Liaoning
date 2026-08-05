@@ -155,6 +155,8 @@ https://cc-hqw8u5r1nshjc.akamaized.net/scheduler/scheduleMaster/352/variant/2209
 https://appletree-mytime-samsungbrazil.amagi.tv/playlist720p.m3u8
 #EXTINF:-1 tvg-id="Wu Tang Collection" tvg-name="Wu Tang Collection" group-title="影视",Wu Tang Collection
 https://dbrb49pjoymg4.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/9e5f5be6-b8ed-4ae9-ab7c-2cfed1ae9660/5.m3u8
+#EXTINF:-1 tvg-id="LoveLiveGundam" tvg-name="LoveLiveGundam" group-title="影视",LoveLiveGundam
+https://plwb.live.weibo.com/alicdn/5323629493751551.flv
 
 #港澳台
 #EXTINF:-1 tvg-id="翡翠台" tvg-name="翡翠台" group-title="港澳台",翡翠台
