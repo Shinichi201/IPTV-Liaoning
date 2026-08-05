@@ -264,9 +264,9 @@ https://lightning-tracesport-samsungau.amagi.tv/playlist1080p.m3u8
 https://d9ssxzmclhfo4.cloudfront.net/bein_sports1080p.m3u8
 #EXTINF:-1 tvg-id="Wild Earth" tvg-name="Wild Earth" tvg-logo="https://raw.githubusercontent.com/Shinichi201/IPTV-Liaoning/refs/heads/main/TVlogos/WE_LOGO_LIGHT.png" group-title="国际",Wild Earth
 https://wildearth-plex.amagi.tv/masterR1080p.m3u8
-#EXTINF:-1 tvg-id="NHK G" tvg-name="NHK G" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/nhk_g.png",NHK G
+#EXTINF:-1 tvg-id="NHK G" tvg-name="NHK G" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/nhk_g.png" group-title="国际",NHK G
 http://tsb-mega.i9.ee/stream/nhkg_avc_1080p
-#EXTINF:-1 tvg-id="NHK G" tvg-name="NHK G" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/nhk_g.png",NHK G
+#EXTINF:-1 tvg-id="NHK G" tvg-name="NHK G" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/nhk_g.png" group-title="国际",NHK G
 http://tsb-mega.i9.ee/stream/nhkg_hevc_1080p
 #EXTINF:-1 tvg-id="日テレNEWS24" tvg-name="日テレNEWS24" tvg-logo="https://news.ntv.co.jp/images/live-logo.svg" group-title="国际",日テレNEWS24
 https://n24-cdn-live-ybc.ntv.co.jp/ch01/index_high.m3u8
