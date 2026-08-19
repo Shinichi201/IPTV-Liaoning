@@ -268,6 +268,10 @@ http://tsb-mega.i9.ee/stream/nhkg_avc_1080p
 http://tsb-mega.i9.ee/stream/nhkg_hevc_1080p
 #EXTINF:-1 tvg-id="日テレNEWS24" tvg-name="日テレNEWS24" tvg-logo="https://news.ntv.co.jp/images/live-logo.svg" group-title="国际",日テレNEWS24
 https://n24-cdn-live-ybc.ntv.co.jp/ch01/index_high.m3u8
+#EXTINF:-1 tvg-id="NHKWORLD" tvg-name="NHKWORLD"  group-title="国际",NHKWorld
+https://masterpl.hls.nhkworld.jp/hls/w/live/master.m3u8
+#EXTINF:-1 tvg-id="NHKWORLDP" tvg-name="NHKWORLDP"  group-title="国际",NHKWorldPremium
+https://masterpl.hls.nhkworld.jp/hls/wp/live/master.m3u8
 #EXTINF:-1 tvg-id="QVC Japan" tvg-name="QVC Japan" tvg-logo="https://raw.githubusercontent.com/Shinichi201/IPTV-Liaoning/refs/heads/main/TVlogos/QVC%20Japan.png" group-title="国际",QVC Japan
 https://d1flvb4iqlercm.cloudfront.net/live/live_1080p_2nd.m3u8
 #EXTINF:-1 tvg-id="SHOP CHANNEL" tvg-name="SHOP CHANNEL" tvg-logo="https://raw.githubusercontent.com/Shinichi201/IPTV-Liaoning/refs/heads/main/TVlogos/SHOP%20CHANNEL.png" group-title="国际",SHOP CHANNEL
