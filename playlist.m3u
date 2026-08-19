@@ -131,8 +131,6 @@ http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227727/index.m3u8
 http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227635/index.m3u8
 #EXTINF:-1 tvg-id="华语剧" tvg-name="华语剧" group-title="影视",华语剧
 http://iptv.4666888.xyz/iptv2A.php?id=24
-#EXTINF:-1 tvg-id="黄金翡翠" tvg-name="黄金翡翠" group-title="影视",黄金翡翠
-http://iptv.4666888.xyz/iptv2A.php?id=32
 #EXTINF:-1 tvg-id="千禧经典" tvg-name="千禧经典" group-title="影视",千禧经典
 http://iptv.4666888.xyz/iptv2A.php?id=22
 #EXTINF:-1 tvg-id="美亚电影" tvg-name="美亚电影" group-title="影视",美亚电影
@@ -143,45 +141,43 @@ http://iptv.4666888.xyz/iptv2A.php?id=56
 http://iptv.4666888.xyz/iptv2A.php?id=42
 #EXTINF:-1 tvg-id="龙华电影" tvg-name="龙华电影" group-title="影视",龙华电影
 http://iptv.4666888.xyz/iptv2A.php?id=45
-#EXTINF:-1 tvg-id="龙祥时代" tvg-name="龙祥时代" group-title="影视",龙祥时代
-http://171.38.107.33:8282/tsfile/live/1081_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="天映经典" tvg-name="天映经典" group-title="影视",天映经典
-https://o11.163189.xyz/stream/live/ccm/
+#EXTINF:-1 tvg-id="龙华洋片" tvg-name="龙华洋片" group-title="影视",龙华洋片
+http://iptv.4666888.xyz/iptv2A.php?id=60
+#EXTINF:-1 tvg-id="东森电影" tvg-name="东森电影" group-title="影视",东森电影
+http://iptv.4666888.xyz/iptv2A.php?id=48
 #EXTINF:-1 tvg-id="ROCKACTION" tvg-name="ROCKACTION" group-title="影视",ROCKAction
 http://iptv.4666888.xyz/iptv2A.php?id=50
 #EXTINF:-1 tvg-id="CINDIE TV" tvg-name="CINDIE TV" group-title="影视",CINDIE TV
 https://cc-hqw8u5r1nshjc.akamaized.net/scheduler/scheduleMaster/352/variant/22099959.m3u8
 #EXTINF:-1 tvg-id="MyTime Movie Network" tvg-name="MyTime Movie Network" group-title="影视",MyTime Movie Network
 https://appletree-mytime-samsungbrazil.amagi.tv/playlist720p.m3u8
-#EXTINF:-1 tvg-id="Wu Tang Collection" tvg-name="Wu Tang Collection" group-title="影视",Wu Tang Collection
-https://dbrb49pjoymg4.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/9e5f5be6-b8ed-4ae9-ab7c-2cfed1ae9660/5.m3u8
-#EXTINF:-1 tvg-id="LoveLiveGundam" tvg-name="LoveLiveGundam" group-title="影视",LoveLiveGundam
-https://plwb.live.weibo.com/alicdn/5323629493751551.flv
 
 #港澳台
 #EXTINF:-1 tvg-id="翡翠台" tvg-name="翡翠台" group-title="港澳台",翡翠台
-http://mytv.cdn.loc.cc/o12.php?id=fct
+https://cdn.qd.je/163189/fct4k
 #EXTINF:-1 tvg-id="翡翠台" tvg-name="翡翠台" group-title="港澳台",翡翠台
-http://r.jdshipin.com/qClQf
+https://cdn6.cc.cd/163189/fct
 #EXTINF:-1 tvg-id="翡翠台" tvg-name="翡翠台" group-title="港澳台",翡翠台
-https://o11.163189.xyz/stream/tvb/fct/
+http://iptv.4666888.xyz/iptv2A.php?id=28
 #EXTINF:-1 tvg-id="明珠台" tvg-name="明珠台" group-title="港澳台",明珠台
-http://mytv.cdn.loc.cc/o12.php?id=mzt
+https://cdn6.cc.cd/163189/mzt
 #EXTINF:-1 tvg-id="明珠台" tvg-name="明珠台" group-title="港澳台",明珠台
-http://r.jdshipin.com/ZQ4kN
+http://iptv.4666888.xyz/iptv2A.php?id=8
 #EXTINF:-1 tvg-id="明珠台" tvg-name="明珠台" group-title="港澳台",明珠台
-https://o11.163189.xyz/stream/tvb/mzt/
+http://iptv.4666888.xyz/iptv2A.php?id=29
+#EXTINF:-1 tvg-id="无线新闻" tvg-name="无线新闻" group-title="港澳台",无线新闻
+https://cdn6.cc.cd/163189/wxxw
 #EXTINF:-1 tvg-id="无线新闻" tvg-name="无线新闻" group-title="港澳台",无线新闻
 http://r.jdshipin.com/CkuBd
-#EXTINF:-1 tvg-id="无线新闻" tvg-name="无线新闻" group-title="港澳台",无线新闻
-http://cdn9.163189.xyz/smt1.1.php?id=inews_twn
 #EXTINF:-1 tvg-id="RTHK31" tvg-name="RTHK31" group-title="港澳台",RTHK31
 https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/stream5/streamPlaylist.m3u8
 #https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8
+#EXTINF:-1 tvg-id="RTHK31" tvg-name="RTHK31" group-title="港澳台",RTHK31
+http://iptv.4666888.xyz/iptv2A.php?id=23
 #EXTINF:-1 tvg-id="VIUTV" tvg-name="VIUTV" group-title="港澳台",VIUTV
 http://r.jdshipin.com/TcKr2
 #EXTINF:-1 tvg-id="NOW新闻" tvg-name="NOW新闻" group-title="港澳台",NOW新闻
-http://cdn.163189.xyz/163189/now
+https://fast.hidns.vip/163189/now
 #EXTINF:-1 tvg-id="台视" tvg-name="台视" group-title="港澳台",台视
 rtmp://f13h.mine.nu/sat/tv071
 #EXTINF:-1 tvg-id="台视" tvg-name="台视" group-title="港澳台",台视
@@ -204,24 +200,24 @@ http://211.72.174.95:8113/0.ts
 http://211.72.174.95:8116/0.ts
 #EXTINF:-1 tvg-id="民视新闻" tvg-name="民视新闻" group-title="港澳台",民视新闻
 http://211.72.174.95:8117/0.ts
+#EXTINF:-1 tvg-id="TVBS新闻" tvg-name="TVBS新闻" group-title="港澳台",TVBS新闻
+http://iptv.4666888.xyz/iptv2A.php?id=43
 
 #东南亚
-#EXTINF:-1 tvg-id="TVB Jade" tvg-name="TVB Jade" tvg-logo="https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/TVB1.png" group-title="东南亚",TVB Jade
-http://cdn9.163189.xyz/smt1.1.php?id=Tvbjade
 #EXTINF:-1 tvg-id="Astro AOD" tvg-name="Astro AOD" tvg-logo="https://raw.githubusercontent.com/Shinichi201/IPTV-Liaoning/refs/heads/main/TVlogos/Astro_AOD_(2024).png" group-title="东南亚",Astro AOD
-https://o11.163189.xyz/stream/live/aod/
+http://cdn3.indevs.in/stream/live/aod/
 #EXTINF:-1 tvg-id="Astro AEC" tvg-name="Astro AEC" tvg-logo="https://raw.githubusercontent.com/Shinichi201/IPTV-Liaoning/refs/heads/main/TVlogos/Astro_AEC_(2024).png" group-title="东南亚",Astro AEC
-https://o11.163189.xyz/stream/live/aec/
+http://cdn3.indevs.in/stream/live/aec/
 #EXTINF:-1 tvg-id="八度空间" tvg-name="八度空间" tvg-logo="https://raw.githubusercontent.com/Shinichi201/IPTV-Liaoning/refs/heads/main/TVlogos/Logo_8TV_Malaysia.png" group-title="东南亚",八度空间
-https://cdn6.163189.xyz/163189/8tv
+http://cdn6.cc.cd/163189/8tv
 #EXTINF:-1 tvg-id="八度空间" tvg-name="八度空间" tvg-logo="https://raw.githubusercontent.com/Shinichi201/IPTV-Liaoning/refs/heads/main/TVlogos/Logo_8TV_Malaysia.png" group-title="东南亚",八度空间
 http://iptv.4666888.xyz/iptv2A.php?id=52
 #EXTINF:-1 tvg-id="CH5" tvg-name="CH5" tvg-logo="https://raw.githubusercontent.com/Shinichi201/IPTV-Liaoning/refs/heads/main/TVlogos/Mediacorp_Channel_5_2023.svg1.png" group-title="东南亚",CH5
-https://cdn6.163189.xyz/163189/ch5
+http://cdn6.cc.cd/163189/ch5
 #EXTINF:-1 tvg-id="CH8" tvg-name="CH8" tvg-logo="https://raw.githubusercontent.com/Shinichi201/IPTV-Liaoning/refs/heads/main/TVlogos/Mediacorp_Channel_8_2023.svg.png" group-title="东南亚",CH8
-https://cdn6.163189.xyz/163189/ch8
+http://cdn6.cc.cd/163189/ch8
 #EXTINF:-1 tvg-id="CHU" tvg-name="CHU" tvg-logo="https://raw.githubusercontent.com/Shinichi201/IPTV-Liaoning/refs/heads/main/TVlogos/Mediacorp_Channel_U_2023.svg.png" group-title="东南亚",CHU
-https://cdn6.163189.xyz/163189/chu
+http://cdn6.cc.cd/163189/chu
 
 #国际
 #EXTINF:-1 tvg-id="CGTN" tvg-name="CGTN" group-title="国际",CGTN
@@ -233,17 +229,17 @@ https://english-livetx.cgtn.com/hls/yypdjlctzb_hd.m3u8
 #EXTINF:-1 tvg-id="CGTN纪录" tvg-name="CGTN纪录" group-title="国际",CGTN纪录
 https://0472.org/hls/cgtnd.m3u8
 #EXTINF:-1 tvg-id="凤凰中文" tvg-name="凤凰中文" group-title="国际",凤凰中文
-http://cdn6.163189.xyz/163189/fhzw
+http://bobohome.ignorelist.com:20247/fengshows?id=2.m3u8
 #EXTINF:-1 tvg-id="凤凰中文" tvg-name="凤凰中文" group-title="国际",凤凰中文
-http://tv.groupshare.com.cn/fhtv?id=cn&prefix=86&phone=18972346553&pwd=Sm623008
+https://cdn6.cc.cd/163189/fhzw
 #EXTINF:-1 tvg-id="凤凰资讯" tvg-name="凤凰资讯" group-title="国际",凤凰资讯
-http://cdn6.163189.xyz/163189/fhzx
+http://bobohome.ignorelist.com:20247/fengshows?id=1.m3u8
 #EXTINF:-1 tvg-id="凤凰资讯" tvg-name="凤凰资讯" group-title="国际",凤凰资讯
-http://tv.groupshare.com.cn/fhtv?id=info&prefix=86&phone=18972346553&pwd=Sm623008
+https://cdn6.cc.cd/163189/fhzx
 #EXTINF:-1 tvg-id="凤凰香港" tvg-name="凤凰香港" group-title="国际",凤凰香港
-http://cdn6.163189.xyz/163189/fhhk
+http://bobohome.ignorelist.com:20247/fengshows?id=3.m3u8
 #EXTINF:-1 tvg-id="凤凰香港" tvg-name="凤凰香港" group-title="国际",凤凰香港
-http://tv.groupshare.com.cn/fhtv?id=hk&prefix=86&phone=18972346553&pwd=Sm623008
+https://cdn6.cc.cd/163189/fhhk
 #EXTINF:-1 tvg-id="新唐人" tvg-name="新唐人" group-title="国际",新唐人
 https://ntd02.akamaized.net/HD-NY/tracks-v3a1/mono.m3u8
 #EXTINF:-1 tvg-id="新唐人亚太" tvg-name="新唐人亚太" group-title="国际",新唐人亚太
