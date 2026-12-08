@@ -157,6 +157,10 @@ http://iptv.4666888.xyz/iptv2A.php?id=60
 http://iptv.4666888.xyz/iptv2A.php?id=48
 #EXTINF:-1 tvg-id="ROCKACTION" tvg-name="ROCKACTION" group-title="影视",ROCKAction
 http://iptv.4666888.xyz/iptv2A.php?id=50
+#EXTINF:-1 tvg-id="KIX" tvg-name="KIX" group-title="影视",KIX
+https://ec05-pop1-hlc.tv360.vn/bpk-token/owcoypxs5tmt55v6wsxhjbhmhz2yj3b6/bpk-tv/166/output/166-audio_214835_und=214800-video=5254000.m3u8
+#EXTINF:-1 tvg-id="History" tvg-name="History" group-title="影视",History
+https://freem3u.xyz/api/live/play.m3u8?vid=9856
 #EXTINF:-1 tvg-id="CINDIE TV" tvg-name="CINDIE TV" group-title="影视",CINDIE TV
 https://cc-hqw8u5r1nshjc.akamaized.net/scheduler/scheduleMaster/352/variant/22099959.m3u8
 #EXTINF:-1 tvg-id="MyTime Movie Network" tvg-name="MyTime Movie Network" group-title="影视",MyTime Movie Network
@@ -238,6 +242,8 @@ https://0472.org/hls/cgtn.m3u8
 https://english-livetx.cgtn.com/hls/yypdjlctzb_hd.m3u8
 #EXTINF:-1 tvg-id="CGTN纪录" tvg-name="CGTN纪录" group-title="国际",CGTN纪录
 https://0472.org/hls/cgtnd.m3u8
+#EXTINF:-1 tvg-id="China Travel" tvg-name="China Travel" group-title="国际",China Travel
+https://fastlive.cctvplus.com/out/v1/ca6f9297b7314a63959435028af287fc/index_1.m3u8
 #EXTINF:-1 tvg-id="凤凰中文" tvg-name="凤凰中文" group-title="国际",凤凰中文
 http://bobohome.ignorelist.com:20247/fengshows?id=2.m3u8
 #EXTINF:-1 tvg-id="凤凰中文" tvg-name="凤凰中文" group-title="国际",凤凰中文
@@ -256,10 +262,14 @@ https://ntd02.akamaized.net/HD-NY/tracks-v3a1/mono.m3u8
 https://ntd02.akamaized.net/NTDA/index.m3u8
 #EXTINF:-1 tvg-id="BBCNEWS" tvg-name="BBCNEWS" group-title="国际",BBCNEWS
 https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/t=3840/v=pv14/b=5070016/main.m3u8
+#EXTINF:-1 tvg-id="CNN" tvg-name="CNN" group-title="国际",CNN
+https://tvsen6.aynaott.com/cnn/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-id="RT News" tvg-name="RT News" tvg-logo="https://raw.githubusercontent.com/Shinichi201/IPTV-Liaoning/refs/heads/main/TVlogos/Russia-today.png" group-title="国际",RT News
 https://rt-glb.rttv.com/dvr/rtnews/playlist_4500Kb.m3u8
 #EXTINF:-1 tvg-id="ABCNews" tvg-name="ABCNews" tvg-logo="https://raw.githubusercontent.com/Shinichi201/IPTV-Liaoning/refs/heads/main/TVlogos/ABC%20News%20Live.png" group-title="国际",ABC News
 https://d4ybyqrhce41r.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-xumo-linear-nbcu-hlsv3/master.m3u8?ads.channelId=99991626
+#EXTINF:-1 tvg-id="France 24 French" tvg-name="France 24 French" group-title="国际",France 24 French
+https://live.france24.com/hls/live/2037179-b/F24_FR_HI_HLS/master_5000.m3u8
 #EXTINF:-1 tvg-id="CNA" tvg-name="CNA" group-title="国际",CNA
 https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8
 #EXTINF:-1 tvg-id="Newsmax" tvg-name="Newsmax" tvg-logo="https://raw.githubusercontent.com/Shinichi201/IPTV-Liaoning/refs/heads/main/TVlogos/Newsmax.png" group-title="国际",Newsmax
