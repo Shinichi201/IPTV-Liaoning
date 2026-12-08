@@ -121,6 +121,16 @@ http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227624/index.m3u8
 http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227627/index.m3u8
 #EXTINF:-1 tvg-id="湖南卫视4K" tvg-name="湖南卫视4K" group-title="4K超高清",湖南卫视4K
 http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227630/index.m3u8
+#EXTINF:-1 tvg-id="重庆卫视4K" tvg-name="重庆卫视4K" group-title="4K超高清",重庆卫视4K
+http://hwottcdn1.ln.chinamobile.com/PLTV/11/224/3221227671/index.m3u8
+#EXTINF:-1 tvg-id="贵州卫视4K" tvg-name="贵州卫视4K" group-title="4K超高清",贵州卫视4K
+http://hwottcdn1.ln.chinamobile.com/PLTV/11/224/3221227674/index.m3u8
+#EXTINF:-1 tvg-id="江西卫视4K" tvg-name="江西卫视4K" group-title="4K超高清",江西卫视4K
+http://hwottcdn1.ln.chinamobile.com/PLTV/11/224/3221227769/index.m3u8
+#EXTINF:-1 tvg-id="辽宁卫视4K" tvg-name="辽宁卫视4K" group-title="4K超高清",辽宁卫视4K
+http://hwottcdn1.ln.chinamobile.com/PLTV/11/224/3221227741/index.m3u8
+#EXTINF:-1 tvg-id="天津卫视4K" tvg-name="天津卫视4K" group-title="4K超高清",天津卫视4K
+http://hwottcdn1.ln.chinamobile.com/PLTV/11/224/3221227744/index.m3u8
 
 #影视
 #EXTINF:-1 tvg-id="CHC动作电影" tvg-name="CHC动作电影" group-title="影视",CHC动作电影
@@ -170,7 +180,7 @@ https://cdn6.cc.cd/163189/wxxw
 #EXTINF:-1 tvg-id="无线新闻" tvg-name="无线新闻" group-title="港澳台",无线新闻
 http://r.jdshipin.com/CkuBd
 #EXTINF:-1 tvg-id="RTHK31" tvg-name="RTHK31" group-title="港澳台",RTHK31
-https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/stream5/streamPlaylist.m3u8
+https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/stream05/streamPlaylist.m3u8
 #https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8
 #EXTINF:-1 tvg-id="RTHK31" tvg-name="RTHK31" group-title="港澳台",RTHK31
 http://iptv.4666888.xyz/iptv2A.php?id=23
