@@ -69,9 +69,8 @@ CHC影迷电影,http://hwottcdn1.ln.chinamobile.com/PLTV/11/224/3221227635/index
 公视,http://211.72.174.95:8116/0.ts
 
 国际,#genre#
-CGTN,http://hwottcdn1.ln.chinamobile.com/PLTV/11/224/3221226172/index.m3u8
-CGTN,http://english-livetx.cgtn.com/hls/yypdyyctzb_hd.m3u8#https://0472.org/hls/cgtn.m3u8
+CGTN,http://english-livetx.cgtn.com/hls/yypdyyctzb_hd.m3u8#https://0472.org/hls/cgtn.m3u8#http://hwottcdn1.ln.chinamobile.com/PLTV/11/224/3221226172/index.m3u8
 CGTN纪录,https://english-livetx.cgtn.com/hls/yypdjlctzb_hd.m3u8#https://0472.org/hls/cgtnd.m3u8
-凤凰中文,http://cdn6.163189.xyz/163189/fhzw#http://iptv.4666888.xyz/iptv2A.php?id=27#http://r.jdshipin.com/cCCzW
-凤凰资讯,http://cdn6.163189.xyz/163189/fhzx#http://r.jdshipin.com/0Rp07
-凤凰香港,http://cdn6.163189.xyz/163189/fhhk#http://r.jdshipin.com/yDoTN
+凤凰中文,http://43.152.224.209/qctv.fengshows.cn/live/0701pcc72.flv
+凤凰资讯,http://43.152.224.209/qctv.fengshows.cn/live/0701pin72.flv
+凤凰香港,http://43.152.224.209/qctv.fengshows.cn/live/0701phk72.flv
