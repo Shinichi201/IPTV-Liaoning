@@ -66,21 +66,6 @@ CHC动作电影,http://hwottcdn1.ln.chinamobile.com/PLTV/11/224/3221227724/index
 CHC家庭影院,http://hwottcdn1.ln.chinamobile.com/PLTV/11/224/3221227727/index.m3u8
 CHC影迷电影,http://hwottcdn1.ln.chinamobile.com/PLTV/11/224/3221227635/index.m3u8
 
-体育,#genre#
-FIFA+,https://d2w9q46ikgrcwx.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-of5cbk3sav3w5/v1/sysdata_s_p_a_fifa_7/samsungheadend_us/latest/main/hls/playlist.m3u8
-Trace Sports,https://lightning-tracesport-samsungau.amagi.tv/playlist1080p.m3u8
-BEINSPORTSUSA,https://d9ssxzmclhfo4.cloudfront.net/bein_sports1080p.m3u8
-
-港澳台,#genre#
-翡翠台,http://218.13.139.26:9901/tsfile/live/1079_1.m3u8?key=txiptv&playlive=1&authid=0
-明珠台,http://120.238.94.82:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0
-ViuTV,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/viu.flv
-
 国际,#genre#
-CGTN,http://english-livetx.cgtn.com/hls/yypdyyctzb_hd.m3u8#https://0472.org/hls/cgtn.m3u8#http://hwottcdn1.ln.chinamobile.com/PLTV/11/224/3221226172/index.m3u8
+CGTN,http://english-livetx.cgtn.com/hls/yypdyyctzb_hd.m3u8#https://0472.org/hls/cgtn.m3u8
 CGTN纪录,https://english-livetx.cgtn.com/hls/yypdjlctzb_hd.m3u8#https://0472.org/hls/cgtnd.m3u8
-凤凰中文,http://43.152.224.209/qctv.fengshows.cn/live/0701pcc72.flv
-凤凰资讯,http://43.152.224.209/qctv.fengshows.cn/live/0701pin72.flv
-凤凰香港,http://43.152.224.209/qctv.fengshows.cn/live/0701phk72.flv
-NHK G,http://tsb-mega.i9.ee/stream/nhkg_avc_1080p#http://tsb-mega.i9.ee/stream/nhkg_hevc_1080p
-日テレNEWS24,https://n24-cdn-live-ybc.ntv.co.jp/ch01/index_high.m3u8
