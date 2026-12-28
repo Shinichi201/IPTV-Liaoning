@@ -269,43 +269,42 @@ http://ebsonairios.ebs.co.kr/ebsutablet500k/_definst_/tablet500k/chunklist_w1965
 http://ebsonairios.ebs.co.kr/ebsutablet500k/tablet500k/playlist.m3u8
 
 #EXTINF:-1 tvg-id="惊艳" tvg-name="惊艳" group-title="国际",惊艳
-http://128.14.206.166/pull-f5.flive.douyincdn.com/live/jyt.flv
+$http://128.14.206.166/pull-f5.flive.douyincdn.com/live/jyt.flv
 #EXTINF:-1 tvg-id="惊艳" tvg-name="惊艳" group-title="国际",惊艳
-http://15.204.105.50:25461/live/G2s9zK2n9m/xDtwVfWM8T/85.ts
+$http://15.204.105.50:25461/live/G2s9zK2n9m/xDtwVfWM8T/85.ts
 #EXTINF:-1 tvg-id="潘朵啦" tvg-name="潘朵啦" group-title="国际",潘朵啦
-http://15.204.105.50:25461/live/G2s9zK2n9m/xDtwVfWM8T/86.ts
+$http://15.204.105.50:25461/live/G2s9zK2n9m/xDtwVfWM8T/86.ts
 #EXTINF:-1 tvg-id="彩虹" tvg-name="彩虹" group-title="国际",彩虹
-http://15.204.105.50:25461/live/G2s9zK2n9m/xDtwVfWM8T/87.ts
+$http://15.204.105.50:25461/live/G2s9zK2n9m/xDtwVfWM8T/87.ts
 #EXTINF:-1 tvg-id="完美台" tvg-name="完美台" group-title="国际",完美台
-http://15.204.105.50:25461/live/G2s9zK2n9m/xDtwVfWM8T/86.ts
-#EXTINF:-1 tvg-id="松1" tvg-name="松1" group-title="国际",松1
-http://128.14.206.166/pull-f5.flive.douyincdn.com/live/s1t.flv
-#EXTINF:-1 tvg-id="松1" tvg-name="松1" group-title="国际",松1
-http://15.204.105.50:25461/live/G2s9zK2n9m/xDtwVfWM8T/88.ts
-#EXTINF:-1 tvg-id="松2" tvg-name="松2" group-title="国际",松2
-http://15.204.105.50:25461/live/G2s9zK2n9m/xDtwVfWM8T/89.ts
-#EXTINF:-1 tvg-id="松3" tvg-name="松3" group-title="国际",松3
-http://15.204.105.50:25461/live/G2s9zK2n9m/xDtwVfWM8T/90.ts
+$http://15.204.105.50:25461/live/G2s9zK2n9m/xDtwVfWM8T/86.ts
+#EXTINF:-1 tvg-id="松1" tvg-name="松1" group-title="国际",松视1
+$http://128.14.206.166/pull-f5.flive.douyincdn.com/live/s1t.flv
+#EXTINF:-1 tvg-id="松1" tvg-name="松1" group-title="国际",松视1
+$http://15.204.105.50:25461/live/G2s9zK2n9m/xDtwVfWM8T/88.ts
+#EXTINF:-1 tvg-id="松2" tvg-name="松2" group-title="国际",松视2
+$http://15.204.105.50:25461/live/G2s9zK2n9m/xDtwVfWM8T/89.ts
+#EXTINF:-1 tvg-id="松3" tvg-name="松3" group-title="国际",松视3
+$http://15.204.105.50:25461/live/G2s9zK2n9m/xDtwVfWM8T/90.ts
 #EXTINF:-1 tvg-id="香蕉" tvg-name="香蕉" group-title="国际",香蕉
-http://128.14.206.166/pull-f5.flive.douyincdn.com/live/xjt.flv
+$http://128.14.206.166/pull-f5.flive.douyincdn.com/live/xjt.flv
 #EXTINF:-1 tvg-id="香蕉" tvg-name="香蕉" group-title="国际",香蕉
-
+$http://15.204.105.50:25461/live/G2s9zK2n9m/xDtwVfWM8T/117.ts
 #EXTINF:-1 group-title="国际",Babes
-http://88.212.7.11/live/test_basbes_hd_hevc/playlist.m3u8
+$http://88.212.7.11/live/test_basbes_hd_hevc/playlist.m3u8
 #EXTINF:-1 group-title="国际",Brazzers
-http://88.212.7.11/live/test_brazzers_hd_hevc/playlist.m3u8
+$http://88.212.7.11/live/test_brazzers_hd_hevc/playlist.m3u8
 #EXTINF:-1 group-title="国际",Extasy
-http://88.212.7.11/live/test_extasy_hd_hevc/playlist.m3u8
+$http://88.212.7.11/live/test_extasy_hd_hevc/playlist.m3u8
 #EXTINF:-1 group-title="国际",Erox
-http://88.212.7.11/live/test_erox_hd_hevc/playlist.m3u8
+$http://88.212.7.11/live/test_erox_hd_hevc/playlist.m3u8
 #EXTINF:-1 group-title="国际",Dorcel
-http://88.212.7.11/live/test_dorcel_hd_hevc/playlist.m3u8
+$http://88.212.7.11/live/test_dorcel_hd_hevc/playlist.m3u8
 #EXTINF:-1 group-title="国际",Desire
-http://88.212.7.11/live/test_desire_hd_hevc/playlist.m3u8  
+$http://88.212.7.11/live/test_desire_hd_hevc/playlist.m3u8  
 #EXTINF:-1 group-title="国际",Leo HD
-http://88.212.7.11/live/test_leo_hd_hevc/playlist.m3u8
+$http://88.212.7.11/live/test_leo_hd_hevc/playlist.m3u8
 #EXTINF:-1 group-title="国际",Reality Kings
-http://88.212.7.11/live/test_realitykings_sd_hevc/playlist.m3u8
+$http://88.212.7.11/live/test_realitykings_sd_hevc/playlist.m3u8
 #EXTINF:-1 group-title="国际",Eroxxx
-http://88.212.7.11/live/test_eroxxx_hd_hevc/playlist.m3u8
-http://15.204.105.50:25461/live/G2s9zK2n9m/xDtwVfWM8T/117.ts
+$ http://88.212.7.11/live/test_eroxxx_hd_hevc/playlist.m3u8
