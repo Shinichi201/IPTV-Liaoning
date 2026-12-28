@@ -207,8 +207,6 @@ https://0472.org/hls/cgtn.m3u8
 https://english-livetx.cgtn.com/hls/yypdjlctzb_hd.m3u8
 #EXTINF:-1 tvg-id="CGTN纪录" tvg-name="CGTN纪录" group-title="国际",CGTN纪录
 https://0472.org/hls/cgtnd.m3u8
-#EXTINF:-1 tvg-id="China Travel" tvg-name="China Travel" group-title="国际",China Travel
-https://fastlive.cctvplus.com/out/v1/ca6f9297b7314a63959435028af287fc/index_1.m3u8
 #EXTINF:-1 tvg-id="凤凰中文" tvg-name="凤凰中文" group-title="国际",凤凰中文
 http://112.92.129.96:9898/hls/128/index.m3u8
 #EXTINF:-1 tvg-id="凤凰中文" tvg-name="凤凰中文" group-title="国际",凤凰中文
@@ -272,15 +270,25 @@ http://ebsonairios.ebs.co.kr/ebsutablet500k/_definst_/tablet500k/chunklist_w1965
 #EXTINF:-1 tvg-id="EBS-Kids" tvg-name="EBS-Kids" tvg-logo="https://raw.githubusercontent.com/Shinichi201/IPTV-Liaoning/refs/heads/main/TVlogos/EBS_kids.png" group-title="国际",EBS-Kids
 http://ebsonairios.ebs.co.kr/ebsutablet500k/tablet500k/playlist.m3u8
 
+#EXTINF:-1 tvg-id="惊艳" tvg-name="惊艳" group-title="国际",惊艳
+http://128.14.206.166/pull-f5.flive.douyincdn.com/live/jyt.flv
+#EXTINF:-1 tvg-id="惊艳" tvg-name="惊艳" group-title="国际",惊艳
+http://15.204.105.50:25461/live/G2s9zK2n9m/xDtwVfWM8T/85.ts
+#EXTINF:-1 tvg-id="潘朵啦" tvg-name="潘朵啦" group-title="国际",潘朵啦
+http://15.204.105.50:25461/live/G2s9zK2n9m/xDtwVfWM8T/86.ts
+#EXTINF:-1 tvg-id="彩虹" tvg-name="彩虹" group-title="国际",彩虹
+http://15.204.105.50:25461/live/G2s9zK2n9m/xDtwVfWM8T/87.ts
+#EXTINF:-1 tvg-id="完美台" tvg-name="完美台" group-title="国际",完美台
+http://15.204.105.50:25461/live/G2s9zK2n9m/xDtwVfWM8T/86.ts
+#EXTINF:-1 tvg-id="松1" tvg-name="松1" group-title="国际",松1
+http://128.14.206.166/pull-f5.flive.douyincdn.com/live/s1t.flv
+#EXTINF:-1 tvg-id="松1" tvg-name="松1" group-title="国际",松1
+http://15.204.105.50:25461/live/G2s9zK2n9m/xDtwVfWM8T/88.ts
+#EXTINF:-1 tvg-id="松2" tvg-name="松2" group-title="国际",松2
+http://15.204.105.50:25461/live/G2s9zK2n9m/xDtwVfWM8T/89.ts
+#EXTINF:-1 tvg-id="松3" tvg-name="松3" group-title="国际",松3
+http://15.204.105.50:25461/live/G2s9zK2n9m/xDtwVfWM8T/90.ts
+#EXTINF:-1 tvg-id="香蕉" tvg-name="香蕉" group-title="国际",香蕉
+http://128.14.206.166/pull-f5.flive.douyincdn.com/live/xjt.flv
 #EXTINF:-1 tvg-id="香蕉" tvg-name="香蕉" group-title="国际",香蕉
 http://15.204.105.50:25461/live/G2s9zK2n9m/xDtwVfWM8T/117.ts
-#EXTINF:-1 tvg-id="松1" tvg-name="松1" group-title="国际",松1
-松1,http://15.204.105.50:25461/live/G2s9zK2n9m/xDtwVfWM8T/88.ts
-松2,http://15.204.105.50:25461/live/G2s9zK2n9m/xDtwVfWM8T/89.ts
-松3,http://15.204.105.50:25461/live/G2s9zK2n9m/xDtwVfWM8T/90.ts
-惊艳,http://15.204.105.50:25461/live/G2s9zK2n9m/xDtwVfWM8T/85.ts
-潘朵啦,http://15.204.105.50:25461/live/G2s9zK2n9m/xDtwVfWM8T/86.ts
-彩虹,http://15.204.105.50:25461/live/G2s9zK2n9m/xDtwVfWM8T/87.ts
-精艳,http://15.204.105.50:25461/live/G2s9zK2n9m/xDtwVfWM8T/85.ts
-完美台,http://15.204.105.50:25461/live/G2s9zK2n9m/xDtwVfWM8T/86.ts
-松视1,http://15.204.105.50:25461/live/G2s9zK2n9m/xDtwVfWM8T/88.ts
